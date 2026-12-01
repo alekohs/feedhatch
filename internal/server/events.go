@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"time"
 
-	"alekohs/feedhatch/internal/event"
+	"github.com/alekohs/feedhatch/internal/event"
 )
 
 func (s *Server) broadcast(e event.Event) {

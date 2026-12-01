@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"alekohs/feedhatch/internal/event"
-	"alekohs/feedhatch/internal/settings"
-	"alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/event"
+	"github.com/alekohs/feedhatch/internal/settings"
+	"github.com/alekohs/feedhatch/internal/store"
 )
 
 func startTest(t *testing.T) *Server {

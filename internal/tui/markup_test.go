@@ -11,7 +11,7 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"alekohs/feedhatch/internal/parser"
+	"github.com/alekohs/feedhatch/internal/parser"
 )
 
 const (

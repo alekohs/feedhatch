@@ -283,3 +283,14 @@ func TestListFooterShowsFilterHint(t *testing.T) {
 		t.Fatal("the help hint must stay visible when the footer is squeezed")
 	}
 }
+
+func TestListFooterShowsReadToggleHint(t *testing.T) {
+	m := sizedModel(t)
+	for _, width := range []int{80, 100, 140} {
+		m.width = width
+		lines := strings.Split(viewText(m), "\n")
+		if footer := lines[len(lines)-2]; !strings.Contains(footer, "m läst/oläst") {
+			t.Fatalf("width %d: footer: %q", width, footer)
+		}
+	}
+}

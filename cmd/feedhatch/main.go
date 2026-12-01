@@ -10,6 +10,7 @@ import (
 	"os"
 	"os/signal"
 	"path/filepath"
+	"runtime/debug"
 	"syscall"
 	"time"
 
@@ -17,15 +18,15 @@ import (
 	"charm.land/log/v2"
 	"gopkg.in/natefinch/lumberjack.v2"
 
-	"alekohs/feedhatch/internal/constants"
-	"alekohs/feedhatch/internal/event"
-	"alekohs/feedhatch/internal/graphics"
-	"alekohs/feedhatch/internal/images"
-	"alekohs/feedhatch/internal/opml"
-	"alekohs/feedhatch/internal/server"
-	"alekohs/feedhatch/internal/settings"
-	"alekohs/feedhatch/internal/store"
-	"alekohs/feedhatch/internal/tui"
+	"github.com/alekohs/feedhatch/internal/constants"
+	"github.com/alekohs/feedhatch/internal/event"
+	"github.com/alekohs/feedhatch/internal/graphics"
+	"github.com/alekohs/feedhatch/internal/images"
+	"github.com/alekohs/feedhatch/internal/opml"
+	"github.com/alekohs/feedhatch/internal/server"
+	"github.com/alekohs/feedhatch/internal/settings"
+	"github.com/alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/tui"
 )
 
 // version is set at build time, e.g. -ldflags "-X main.version=1.0.0".
@@ -55,6 +56,10 @@ func main() {
 	flag.Parse()
 
 	if *showVersion {
+		// Without -X main.version (go install, go build), use the version Go records in the binary.
+		if info, ok := debug.ReadBuildInfo(); version == "dev" && ok && info.Main.Version != "(devel)" && info.Main.Version != "" {
+			version = info.Main.Version
+		}
 		fmt.Println("feedhatch", version)
 		return
 	}

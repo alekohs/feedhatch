@@ -9,7 +9,7 @@ import (
 
 	"golang.org/x/net/html/charset"
 
-	"alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/store"
 )
 
 type OPML struct {

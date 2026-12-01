@@ -10,12 +10,12 @@ import (
 	"sync/atomic"
 	"time"
 
-	"alekohs/feedhatch/internal/event"
-	"alekohs/feedhatch/internal/feed"
-	"alekohs/feedhatch/internal/notify"
-	"alekohs/feedhatch/internal/settings"
-	"alekohs/feedhatch/internal/store"
-	"alekohs/feedhatch/internal/worker"
+	"github.com/alekohs/feedhatch/internal/event"
+	"github.com/alekohs/feedhatch/internal/feed"
+	"github.com/alekohs/feedhatch/internal/notify"
+	"github.com/alekohs/feedhatch/internal/settings"
+	"github.com/alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/worker"
 )
 
 // takeOverInterval is how often a process that only listens checks whether the

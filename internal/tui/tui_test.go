@@ -11,8 +11,8 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"alekohs/feedhatch/internal/event"
-	"alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/event"
+	"github.com/alekohs/feedhatch/internal/store"
 )
 
 func sizedModel(t *testing.T) Model {

@@ -8,7 +8,7 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"alekohs/feedhatch/internal/settings"
+	"github.com/alekohs/feedhatch/internal/settings"
 )
 
 // settingsModel is a model that remembers its settings in a file of its own.

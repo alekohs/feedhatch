@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"alekohs/feedhatch/internal/constants"
-	"alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/constants"
+	"github.com/alekohs/feedhatch/internal/store"
 	"github.com/mmcdole/gofeed"
 )
 

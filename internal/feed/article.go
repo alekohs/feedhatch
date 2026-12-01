@@ -11,7 +11,7 @@ import (
 
 	"codeberg.org/readeck/go-readability/v2"
 
-	"alekohs/feedhatch/internal/constants"
+	"github.com/alekohs/feedhatch/internal/constants"
 )
 
 // FullArticle downloads the page at link and returns its main content as HTML, without

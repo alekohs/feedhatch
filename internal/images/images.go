@@ -23,7 +23,7 @@ import (
 	"golang.org/x/image/draw"
 	_ "golang.org/x/image/webp"
 
-	"alekohs/feedhatch/internal/constants"
+	"github.com/alekohs/feedhatch/internal/constants"
 )
 
 const (

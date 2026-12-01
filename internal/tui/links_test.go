@@ -10,7 +10,7 @@ import (
 	tea "charm.land/bubbletea/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"alekohs/feedhatch/internal/parser"
+	"github.com/alekohs/feedhatch/internal/parser"
 )
 
 // linkModel opens an article whose body has a relative link, with openURL recorded

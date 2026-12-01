@@ -1,6 +1,6 @@
 package tui
 
-import "alekohs/feedhatch/internal/settings"
+import "github.com/alekohs/feedhatch/internal/settings"
 
 // saveSettings remembers the current choices in the settings file.
 func (m *Model) saveSettings() {
