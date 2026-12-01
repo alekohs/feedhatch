@@ -43,3 +43,18 @@ checksum:
 
 changelog:
   sort: asc
+  format: '{{ trimprefix (trimprefix .Message "feat: ") "fix: " }}'
+  filters:
+    exclude:
+      - "^docs:"
+      - "^chore:"
+      - "^test:"
+  groups:
+    - title: Features
+      regexp: "^feat:"
+      order: 0
+    - title: Fixes
+      regexp: "^fix:"
+      order: 1
+    - title: Other
+      order: 2

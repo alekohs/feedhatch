@@ -110,6 +110,12 @@ release. `install.sh` always installs the latest release and sets the version in
 `make release-snapshot` builds everything locally into `dist/` without
 publishing.
 
+The release notes list the commits since the previous tag, grouped by prefix:
+`feat:` under Features, `fix:` under Fixes and everything else under Other.
+`docs:`, `chore:` and `test:` commits are left out. Scoped prefixes like
+`feat(ui):` are not matched and end up in Other. Squash-merged PRs show the PR
+title, so give PRs the same prefixes.
+
 ## Development
 
 `-dev` (or `make run-dev` / `make run-headless-dev`) uses
