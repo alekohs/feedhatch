@@ -11,8 +11,8 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"alekohs/feedhatch/internal/graphics"
-	"alekohs/feedhatch/internal/parser"
+	"github.com/alekohs/feedhatch/internal/graphics"
+	"github.com/alekohs/feedhatch/internal/parser"
 )
 
 func (m Model) View() tea.View {
@@ -64,11 +64,11 @@ func (m Model) View() tea.View {
 			m.focus == articlesPanel || m.form != nil || m.help || m.logOpen)
 	}
 	footer := footerBar([][2]string{
-		{"j/k", "välj"}, {"enter", "läs"}, {"]/[", "nästa oläst"}, {"{/}", "kategori"}, {"A", "allt läst"}, {"/", "sök"},
+		{"j/k", "välj"}, {"enter", "läs"}, {"]/[", "nästa oläst"}, {"m", "läst/oläst"}, {"A", "allt läst"}, {"/", "sök"}, {"{/}", "kategori"},
 	}, true, m.width, p)
 	if m.wide() {
 		footer = footerBar([][2]string{
-			{"j/k", "välj"}, {"enter", "läs i 3"}, {"]/[", "nästa oläst"}, {"{/}", "kategori"}, {"A", "allt läst"}, {"/", "sök"},
+			{"j/k", "välj"}, {"enter", "läs i 3"}, {"]/[", "nästa oläst"}, {"m", "läst/oläst"}, {"A", "allt läst"}, {"/", "sök"}, {"{/}", "kategori"},
 		}, true, m.width, p)
 	}
 	if m.reading {
