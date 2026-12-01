@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"alekohs/feedhatch/internal/event"
-	"alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/event"
+	"github.com/alekohs/feedhatch/internal/store"
 )
 
 func currentTitle(m Model) string {

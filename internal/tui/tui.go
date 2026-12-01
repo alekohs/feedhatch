@@ -14,11 +14,11 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"alekohs/feedhatch/internal/event"
-	"alekohs/feedhatch/internal/feed"
-	"alekohs/feedhatch/internal/parser"
-	"alekohs/feedhatch/internal/settings"
-	"alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/event"
+	"github.com/alekohs/feedhatch/internal/feed"
+	"github.com/alekohs/feedhatch/internal/parser"
+	"github.com/alekohs/feedhatch/internal/settings"
+	"github.com/alekohs/feedhatch/internal/store"
 )
 
 type article struct {

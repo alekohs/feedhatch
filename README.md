@@ -45,6 +45,31 @@ systemctl --user enable --now feedhatch
 
 `feedhatch -version` prints the installed version.
 
+### With Go
+
+```sh
+go install github.com/alekohs/feedhatch/cmd/feedhatch@latest
+```
+
+This installs only the binary, into `$(go env GOBIN)`, or `$(go env GOPATH)/bin`
+(usually `~/go/bin`) when `GOBIN` is unset; that directory needs to be on your
+`PATH`. For the launcher entry, icon and user service the packages include,
+fetch them from the repository:
+
+```sh
+raw=https://raw.githubusercontent.com/alekohs/feedhatch/main/packaging/linux
+curl -fsSLo ~/.local/share/applications/feedhatch.desktop --create-dirs "$raw/feedhatch.desktop"
+curl -fsSLo ~/.local/share/icons/hicolor/scalable/apps/feedhatch.svg --create-dirs "$raw/feedhatch.svg"
+if bin=$(command -v feedhatch); then
+  mkdir -p ~/.config/systemd/user
+  curl -fsSL "$raw/feedhatch.service" | sed "s|/usr/bin/feedhatch|$bin|" >~/.config/systemd/user/feedhatch.service
+  systemctl --user daemon-reload
+  systemctl --user enable --now feedhatch
+else
+  echo "feedhatch is not on your PATH" >&2
+fi
+```
+
 ## Moving to another computer
 
 ```sh

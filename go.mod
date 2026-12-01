@@ -1,4 +1,4 @@
-module alekohs/feedhatch
+module github.com/alekohs/feedhatch
 
 go 1.27.3
 

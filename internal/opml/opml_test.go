@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/store"
 )
 
 func openTest(t *testing.T) *store.Store {

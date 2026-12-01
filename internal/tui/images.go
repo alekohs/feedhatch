@@ -10,9 +10,9 @@ import (
 	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 
-	"alekohs/feedhatch/internal/graphics"
-	"alekohs/feedhatch/internal/images"
-	"alekohs/feedhatch/internal/parser"
+	"github.com/alekohs/feedhatch/internal/graphics"
+	"github.com/alekohs/feedhatch/internal/images"
+	"github.com/alekohs/feedhatch/internal/parser"
 )
 
 // maxImageRows keeps a tall image from filling the whole reader.

@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"alekohs/feedhatch/internal/event"
+	"github.com/alekohs/feedhatch/internal/event"
 )
 
 var ErrRunning = errors.New("feedhatch is already running")

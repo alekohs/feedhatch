@@ -13,7 +13,7 @@ import (
 
 	"github.com/mmcdole/gofeed"
 
-	"alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/store"
 )
 
 func TestFetch(t *testing.T) {

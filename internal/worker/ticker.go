@@ -4,8 +4,8 @@ import (
 	"context"
 	"time"
 
-	"alekohs/feedhatch/internal/feed"
-	"alekohs/feedhatch/internal/store"
+	"github.com/alekohs/feedhatch/internal/feed"
+	"github.com/alekohs/feedhatch/internal/store"
 )
 
 // Run updates due feeds right away and then every minute until ctx is cancelled.

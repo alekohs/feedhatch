@@ -1,7 +1,6 @@
 package store
 
 import (
-	"alekohs/feedhatch/internal/constants"
 	"database/sql"
 	"embed"
 	"errors"
@@ -11,6 +10,8 @@ import (
 	"sort"
 
 	_ "modernc.org/sqlite"
+
+	"github.com/alekohs/feedhatch/internal/constants"
 )
 
 //go:embed migrations/*.sql

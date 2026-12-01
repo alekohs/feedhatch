@@ -14,8 +14,8 @@ import (
 
 	tea "charm.land/bubbletea/v2"
 
-	"alekohs/feedhatch/internal/graphics"
-	"alekohs/feedhatch/internal/parser"
+	"github.com/alekohs/feedhatch/internal/graphics"
+	"github.com/alekohs/feedhatch/internal/parser"
 )
 
 // imageServer serves one 1000x500 PNG and counts the requests.
